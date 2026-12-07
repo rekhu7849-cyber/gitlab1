@@ -1,0 +1,1 @@
+print(she is so pretty)
